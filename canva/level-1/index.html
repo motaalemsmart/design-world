@@ -1,40 +1,212 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="المستوى الأول في مسار Canva: البداية والتعرّف على مساحة العمل.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="المستوى الأول من مسار Canva في عالم التصميم الذكي: تعرّف على المنصة، مساحة العمل، وأنشئ أول تصميم تطبيقي.">
 <title>Canva من الصفر | المستوى الأول - عالم التصميم الذكي</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#173b70;--blue:#2866a5;--gold:#d6a63a;--ink:#1c2b3e;--muted:#68788c;--paper:#f4f7fb;--line:#e1e8f0}*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:Cairo,sans-serif;color:var(--ink);line-height:1.85}.wrap{width:min(960px,calc(100% - 30px));margin:auto}a{color:var(--blue);font-weight:700;text-decoration:none}.header{background:white;border-bottom:1px solid var(--line);padding:14px 0}.headrow{display:flex;justify-content:space-between;gap:12px;align-items:center}.brand{font-weight:800;color:var(--navy)}.hero{margin:22px 0 18px;padding:30px;border-radius:20px;color:white;background:linear-gradient(115deg,#173b70,#2866a5)}.hero .crumb{color:#f5d992;font-weight:700}.hero h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.35;margin:8px 0}.hero p{margin:0;color:#e4edf7}.progressbox,.panel,.lesson{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:15px 0}.progressline{height:9px;background:#e9eff6;border-radius:20px;overflow:hidden;margin:10px 0}.progressline span{display:block;height:100%;width:0;background:var(--gold);transition:.25s}.muted{color:var(--muted);font-size:.92rem}.lesson h2,.panel h2{color:var(--navy);margin:0 0 8px}.lesson h3{margin:4px 0;color:var(--navy)}.lesson details{border-top:1px solid var(--line);padding:12px 0}.lesson summary{cursor:pointer;font-weight:800;color:var(--blue)}.task{background:#f3f7fc;padding:14px;border-radius:12px;margin:12px 0}.btn{border:0;border-radius:10px;padding:9px 16px;font:inherit;font-weight:800;cursor:pointer;background:var(--navy);color:white}.btn.gold{background:var(--gold);color:#182d48}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.quiz label{display:block;padding:9px 12px;border:1px solid var(--line);border-radius:10px;margin:8px 0;cursor:pointer}.feedback{font-weight:700;margin-top:10px}.footer{text-align:center;color:var(--muted);padding:28px 0}.links{display:flex;gap:16px;flex-wrap:wrap}@media(max-width:600px){.hero{padding:22px}.progressbox,.panel,.lesson{padding:16px}.headrow{align-items:flex-start;flex-direction:column}}
+:root{--navy:#173b70;--blue:#2866a5;--gold:#d6a63a;--ink:#1c2b3e;--muted:#68788c;--paper:#f4f7fb;--line:#e1e8f0;--green:#24764b;--red:#a43d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font-family:Cairo,sans-serif;color:var(--ink);line-height:1.85}
+a{color:var(--blue);font-weight:700;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(960px,calc(100% - 30px));margin:auto}
+.header{background:#fff;border-bottom:1px solid var(--line);padding:12px 0}
+.headrow{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.brand{font-weight:800;color:var(--navy)}
+.links{display:flex;gap:14px;flex-wrap:wrap}
+.hero{margin:18px 0;padding:clamp(22px,4vw,34px);border-radius:20px;color:white;background:linear-gradient(115deg,#173b70,#2866a5)}
+.hero .crumb{color:#f5d992;font-weight:700}
+.hero h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.35;margin:8px 0}
+.hero p{margin:0;color:#e4edf7;max-width:760px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.meta span{background:#ffffff1c;border:1px solid #ffffff38;border-radius:30px;padding:4px 11px;font-size:.88rem}
+.progressbox,.panel,.lesson{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:15px 0}
+.progressline{height:10px;background:#e9eff6;border-radius:20px;overflow:hidden;margin:10px 0}
+.progressline span{display:block;height:100%;width:0;background:var(--gold);transition:width .25s}
+.muted{color:var(--muted);font-size:.92rem}
+.lesson h2,.panel h2{color:var(--navy);margin:0 0 8px}
+.lesson h3{margin:10px 0 4px;color:var(--navy)}
+.lesson details{border-top:1px solid var(--line);padding:12px 0}
+.lesson summary{cursor:pointer;font-weight:800;color:var(--blue)}
+.task{background:#f3f7fc;border-right:4px solid var(--gold);padding:14px;border-radius:12px;margin:12px 0}
+.tip{background:#fff8e8;border:1px solid #f0dfb7;padding:12px 14px;border-radius:12px;margin:12px 0}
+.checkrow{display:flex;align-items:flex-start;gap:9px;margin-top:14px;font-weight:700}
+.checkrow input{margin-top:9px;accent-color:var(--blue);width:18px;height:18px;flex:0 0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:9px 16px;font:inherit;font-weight:800;cursor:pointer;background:var(--navy);color:white}
+.btn.gold{background:var(--gold);color:#182d48}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.quiz fieldset{border:0;padding:0;margin:18px 0}
+.quiz legend{font-weight:800;margin-bottom:8px}
+.option{display:flex;gap:9px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:10px;margin:8px 0;cursor:pointer}
+.option input{margin-top:8px;accent-color:var(--blue)}
+.feedback{font-weight:700;margin-top:12px;padding:12px;border-radius:10px}
+.feedback.good{background:#eaf6ef;color:var(--green)}
+.feedback.retry{background:#fff1ed;color:var(--red)}
+.footer{text-align:center;color:var(--muted);padding:26px 0}
+.notice{border-right:4px solid var(--blue);background:#eef5fc;padding:12px 15px;border-radius:10px}
+@media(max-width:620px){.headrow{align-items:flex-start;flex-direction:column}.progressbox,.panel,.lesson{padding:16px}.links{gap:8px 14px}}
 </style>
 </head>
 <body>
-<header class="header"><div class="wrap headrow"><a class="brand" href="../../">عالم التصميم الذكي</a><div class="links"><a href="../../">العودة إلى عالم التصميم الذكي</a><a href="https://motaalemsmart.wordpress.com/">العودة إلى الصفحة الرئيسية</a></div></div></header>
+<header class="header">
+ <div class="wrap headrow">
+  <a class="brand" href="../../">عالم التصميم الذكي</a>
+  <nav class="links" aria-label="روابط التنقل">
+   <a href="../../">العودة إلى عالم التصميم الذكي</a>
+   <a href="https://motaalemsmart.wordpress.com/">العودة إلى الصفحة الرئيسية</a>
+  </nav>
+ </div>
+</header>
 <main class="wrap">
-<section class="hero"><div class="crumb">مسار Canva · المستوى الأول</div><h1>البداية والتعرّف على Canva</h1><p>خطوتك الأولى نحو التصميم: تعرّف على المنصة، واستكشف مساحة العمل، وأنشئ أول تصميم بسيط بنفسك.</p></section>
-<section class="progressbox"><strong>تقدمك في هذا المستوى</strong><div class="progressline"><span id="progressFill"></span></div><div class="muted" id="progressText">أكملت 0 من 4 دروس</div></section>
-<section class="panel"><h2>قبل أن تبدأ</h2><p>ستحتاج إلى متصفح حديث واتصال بالإنترنت. يمكنك استخدام حساب Canva مجاني للبدء. قد تختلف بعض القوائم والخصائص حسب نوع الحساب وتحديثات Canva.</p><a class="btn gold" href="https://www.canva.com/" target="_blank" rel="noopener">افتح Canva في نافذة جديدة ↗</a></section>
-<section class="lesson" id="l1"><h2>الدرس 1: ما هي Canva؟</h2><p>Canva أداة تصميم عبر الإنترنت تساعدك على إنشاء تصاميم متنوعة باستخدام قوالب وعناصر جاهزة وأدوات تحرير سهلة.</p><details open><summary>ماذا يمكنك أن تصمم؟</summary><ul><li>منشورات وقصص وسائل التواصل الاجتماعي.</li><li>عروض تقديمية وملصقات ودعوات.</li><li>سير ذاتية ومستندات وتصاميم تعليمية.</li><li>مقاطع فيديو وتصاميم متحركة.</li></ul></details><div class="task"><strong>مهمتك:</strong> افتح Canva وتجوّل في الصفحة الرئيسية. لاحظ أنواع التصاميم المقترحة والقوالب المتاحة.</div><label><input type="checkbox" class="done" data-id="1"> أنهيت الدرس الأول</label></section>
-<section class="lesson" id="l2"><h2>الدرس 2: إنشاء حساب والوصول إلى مساحة العمل</h2><p>يمكنك التسجيل أو الدخول باستخدام إحدى طرق الدخول التي تعرضها Canva. بعد الدخول، ستصل إلى الصفحة الرئيسية التي تساعدك على بدء تصميم جديد أو متابعة تصميم سابق.</p><details><summary>خطوات البداية</summary><ol><li>افتح موقع Canva الرسمي.</li><li>اختر التسجيل أو تسجيل الدخول.</li><li>أكمل الخطوات التي تظهر لك.</li><li>بعد الدخول، استكشف الصفحة الرئيسية دون تغيير أي إعداد لا تعرفه.</li></ol></details><div class="task"><strong>تطبيق:</strong> سجّل الدخول، ثم حدّد المكان الذي تبدأ منه تصميمًا جديدًا.</div><label><input type="checkbox" class="done" data-id="2"> أنهيت الدرس الثاني</label></section>
-<section class="lesson" id="l3"><h2>الدرس 3: جولة داخل مساحة العمل</h2><p>عند فتح تصميم، ستتعرف عادةً على مساحة التصميم، وشريط الأدوات، واللوحات الجانبية، وخيارات المشاركة والتنزيل. قد يختلف ترتيب الواجهة قليلًا بين أنواع التصميم والأجهزة.</p><details><summary>العناصر الأساسية</summary><ul><li><strong>مساحة التصميم:</strong> المنطقة التي تظهر فيها الصفحة أو الشرائح.</li><li><strong>الأدوات الجانبية:</strong> للوصول إلى القوالب والعناصر والنصوص والتحميلات وغيرها.</li><li><strong>شريط التحكم:</strong> لتعديل العنصر المحدد وترتيبه وتنسيقه.</li><li><strong>المشاركة والتنزيل:</strong> لحفظ العمل أو مشاركته وفق الخيارات المتاحة.</li></ul></details><div class="task"><strong>تطبيق:</strong> افتح تصميمًا تجريبيًا، وحدد نصًا أو عنصرًا ولاحظ كيف تتغير خيارات التحرير.</div><label><input type="checkbox" class="done" data-id="3"> أنهيت الدرس الثالث</label></section>
-<section class="lesson" id="l4"><h2>الدرس 4: إنشاء أول تصميم وحفظه</h2><p>ابدأ بتصميم بسيط مثل بطاقة ترحيب. اختر قالبًا مناسبًا، وعدّل النص، ثم جرّب تغيير لون أو عنصر واحد. لا تهتم بالكمال في المحاولة الأولى؛ الهدف هو التعرف على خطوات العمل.</p><details><summary>خطوات تنفيذ المشروع</summary><ol><li>اختر نوع تصميم مناسبًا مثل بطاقة أو منشور.</li><li>اختر قالبًا بسيطًا أو صفحة فارغة.</li><li>عدّل العنوان ليصبح «مرحبًا بك في عالمي الإبداعي».</li><li>غيّر لونًا واحدًا وأضف عنصرًا بصريًا مناسبًا.</li><li>أعد تسمية التصميم، ثم تحقق من حفظه في حسابك.</li></ol></details><div class="task"><strong>مشروع المستوى:</strong> أنشئ بطاقة ترحيب بسيطة. احتفظ بها في حسابك لتعود إليها في المستويات القادمة.</div><label><input type="checkbox" class="done" data-id="4"> أنهيت الدرس الرابع والمشروع</label></section>
-<section class="panel quiz"><h2>اختبر فهمك</h2><p>اختر الإجابة الصحيحة لكل سؤال، ثم اضغط على التصحيح.</p>
-<form id="quizForm">
-<p><strong>1. ما الاستخدام الأساسي لـ Canva؟</strong></p><label><input type="radio" name="q1" value="a"> كتابة الأكواد البرمجية فقط</label><label><input type="radio" name="q1" value="b"> إنشاء التصاميم والمحتوى المرئي</label><label><input type="radio" name="q1" value="c"> إدارة قواعد البيانات</label>
-<p><strong>2. أين تبدأ عادةً باستكشاف القوالب والتصاميم السابقة؟</strong></p><label><input type="radio" name="q2" value="a"> الصفحة الرئيسية</label><label><input type="radio" name="q2" value="b"> سلة المحذوفات فقط</label><label><input type="radio" name="q2" value="c"> إعدادات الطابعة</label>
-<p><strong>3. ما أفضل طريقة للتعلم في هذا المستوى؟</strong></p><label><input type="radio" name="q3" value="a"> مشاهدة الشرح دون تطبيق</label><label><input type="radio" name="q3" value="b"> تجربة الأدوات وتنفيذ تصميم بسيط</label><label><input type="radio" name="q3" value="c"> حفظ أسماء القوائم فقط</label>
-<button class="btn gold" type="submit">صحّح إجاباتي</button></form><div id="quizResult" class="feedback" aria-live="polite"></div></section>
-<section class="panel"><h2>ماذا بعد؟</h2><p>بعد إكمال الدروس الأربعة وتنفيذ بطاقة الترحيب، تكون قد أنهيت التهيئة الأولى. المستوى التالي سيتناول مبادئ التصميم: الألوان، والخطوط، والتوازن، والمحاذاة، والتسلسل البصري.</p><div class="actions"><a class="btn" href="../../">العودة إلى بوابة عالم التصميم</a><button class="btn gold" id="resetBtn" type="button">إعادة ضبط التقدم</button></div></section>
+<section class="hero">
+ <div class="crumb">مسار Canva · المستوى الأول</div>
+ <h1>البداية والتعرّف على Canva</h1>
+ <p>في هذا المستوى ستتعرف على Canva، وتستكشف مساحة العمل، ثم تنفّذ بطاقة ترحيب بسيطة بنفسك. لا تحتاج إلى خبرة سابقة؛ اتبع الخطوات وطبّق بعد كل درس.</p>
+ <div class="meta"><span>4 دروس قصيرة</span><span>تطبيق عملي</span><span>اختبار من 5 أسئلة</span></div>
+</section>
+<section class="progressbox" aria-labelledby="progressTitle">
+ <strong id="progressTitle">تقدمك في هذا المستوى</strong>
+ <div class="progressline" role="progressbar" aria-label="نسبة إكمال الدروس" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="progressBar"><span id="progressFill"></span></div>
+ <div class="muted" id="progressText" aria-live="polite">أكملت 0 من 4 دروس · 0%</div>
+</section>
+<section class="panel">
+ <h2>قبل أن تبدأ</h2>
+ <p>ستحتاج إلى متصفح حديث واتصال بالإنترنت. يمكنك البدء بحساب Canva مجاني. قد تختلف أسماء القوائم أو أماكنها قليلًا حسب تحديث الواجهة ونوع الجهاز والخطة المستخدمة.</p>
+ <div class="notice">هدفنا في هذا المستوى هو تعلّم خطوات العمل الأساسية، وليس إتقان جميع أدوات Canva دفعة واحدة.</div>
+ <div class="actions"><a class="btn gold" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">افتح Canva في نافذة جديدة ↗</a></div>
+</section>
+
+<section class="lesson" id="lesson-1">
+ <h2>الدرس الأول: ما هي Canva؟</h2>
+ <p>Canva منصة تصميم عبر الإنترنت تساعدك على إنشاء محتوى بصري باستخدام قوالب جاهزة وعناصر ونصوص وأدوات تحرير. يمكنك البدء من قالب وتعديله، أو إنشاء تصميم من صفحة فارغة.</p>
+ <details open><summary>أمثلة على ما يمكنك إنشاؤه</summary>
+  <ul><li>منشورات وقصص لوسائل التواصل الاجتماعي.</li><li>عروض تقديمية وملصقات ودعوات.</li><li>أوراق عمل ومواد تعليمية وسير ذاتية.</li><li>تصاميم متحركة ومقاطع فيديو قصيرة.</li></ul>
+ </details>
+ <div class="task"><strong>تطبيق سريع:</strong> افتح Canva، وتصفّح أنواع التصميمات الظاهرة في الصفحة الرئيسية. اختر ثلاثة أنواع قد تحتاج إلى تصميمها في دراستك أو عملك.</div>
+ <div class="tip"><strong>تذكّر:</strong> القالب نقطة بداية قابلة للتعديل، وليس تصميمًا يجب أن تستخدمه كما هو.</div>
+ <label class="checkrow"><input type="checkbox" class="done" data-id="1"> أنهيت الدرس الأول ونفذت التطبيق</label>
+</section>
+
+<section class="lesson" id="lesson-2">
+ <h2>الدرس الثاني: إنشاء حساب والوصول إلى مساحة العمل</h2>
+ <p>لبدء استخدام Canva، افتح الموقع الرسمي وسجّل الدخول أو أنشئ حسابًا بالطريقة المتاحة لك. بعد الدخول ستصل إلى الصفحة الرئيسية التي تساعدك على بدء تصميم جديد أو العودة إلى أعمالك.</p>
+ <details><summary>خطوات البداية</summary>
+  <ol><li>افتح موقع Canva الرسمي.</li><li>اختر تسجيل الدخول أو إنشاء حساب.</li><li>أكمل خطوات التسجيل التي تظهر على الشاشة.</li><li>بعد الدخول، لاحظ مكان بدء تصميم جديد ومكان الوصول إلى تصميماتك السابقة.</li></ol>
+ </details>
+ <div class="task"><strong>مهمتك:</strong> سجّل الدخول، ثم حدّد خيار إنشاء تصميم. لا يلزم أن تنشئ تصميمًا الآن؛ يكفي أن تتعرف على مكان الخيار.</div>
+ <div class="tip"><strong>تنبيه:</strong> لا تشارك كلمة المرور أو رموز التحقق مع أي شخص، واستخدم بيانات دخولك على الموقع الرسمي فقط.</div>
+ <label class="checkrow"><input type="checkbox" class="done" data-id="2"> أنهيت الدرس الثاني وتعرّفت على نقطة بدء التصميم</label>
+</section>
+
+<section class="lesson" id="lesson-3">
+ <h2>الدرس الثالث: جولة داخل مساحة العمل</h2>
+ <p>عند فتح تصميم، ستظهر لك مساحة العمل. وهي المكان الذي تضيف فيه النصوص والصور والعناصر، وتعدّل أحجامها وألوانها وترتيبها.</p>
+ <details><summary>تعرّف على الأجزاء الأساسية</summary>
+  <ul><li><strong>مساحة التصميم:</strong> الصفحة أو الشريحة التي تعمل عليها.</li><li><strong>الأدوات واللوحات:</strong> للوصول إلى القوالب والعناصر والنصوص والتحميلات وغيرها.</li><li><strong>خيارات العنصر:</strong> تظهر عند تحديد نص أو صورة، وتتيح تعديل خصائصه.</li><li><strong>المشاركة والتنزيل:</strong> للوصول إلى خيارات مشاركة العمل أو تصديره.</li></ul>
+ </details>
+ <div class="task"><strong>تطبيق موجّه:</strong> افتح تصميمًا تجريبيًا. أضف مربع نص، ثم حدده وغيّر حجمه أو لونه. بعد ذلك جرّب تحريك العنصر داخل الصفحة.</div>
+ <div class="tip"><strong>ملاحظة:</strong> إذا لم تجد أداة في المكان نفسه، استخدم البحث داخل Canva؛ فقد يتغير ترتيب الواجهة مع التحديثات.</div>
+ <label class="checkrow"><input type="checkbox" class="done" data-id="3"> أنهيت الدرس الثالث وجرّبت تعديل عنصر</label>
+</section>
+
+<section class="lesson" id="lesson-4">
+ <h2>الدرس الرابع: أنشئ أول تصميم واحفظه</h2>
+ <p>حان وقت التطبيق. سننشئ بطاقة ترحيب بسيطة تتكون من عنوان واضح، ولونين متناسقين، وعنصر بصري واحد على الأقل.</p>
+ <details open><summary>خطوات تنفيذ بطاقة الترحيب</summary>
+  <ol><li>ابدأ تصميمًا جديدًا واختر مقاس بطاقة أو منشور مناسبًا.</li><li>اختر قالبًا بسيطًا أو صفحة فارغة.</li><li>اكتب العنوان: «مرحبًا بك في عالمي الإبداعي».</li><li>اختر لونًا أساسيًا ولونًا مساعدًا، مع الحفاظ على وضوح النص.</li><li>أضف شكلًا أو صورة مناسبة، وتجنب ازدحام البطاقة بالعناصر.</li><li>أعد تسمية التصميم باسم «بطاقة الترحيب الأولى».</li><li>تحقق من حفظ التصميم في حسابك، وتعرّف على خيارات التنزيل المتاحة.</li></ol>
+ </details>
+ <div class="task"><strong>مشروع المستوى:</strong> أنشئ بطاقة ترحيب واحفظها. قيّم عملك: هل العنوان واضح؟ هل الألوان مريحة؟ هل توجد مساحة كافية حول العناصر؟</div>
+ <label class="checkrow"><input type="checkbox" class="done" data-id="4"> أنهيت الدرس الرابع وحفظت بطاقة الترحيب</label>
+</section>
+
+<section class="panel quiz">
+ <h2>اختبر فهمك</h2>
+ <p>أجب عن الأسئلة الخمسة، ثم اضغط «صحّح إجاباتي». يمكنك إعادة المحاولة بعد مراجعة الدروس.</p>
+ <form id="quizForm">
+  <fieldset><legend>1. ما الاستخدام الأساسي لمنصة Canva؟</legend>
+   <label class="option"><input type="radio" name="q1" value="a" required> إنشاء التصاميم والمحتوى المرئي</label>
+   <label class="option"><input type="radio" name="q1" value="b"> إدارة قواعد البيانات</label>
+   <label class="option"><input type="radio" name="q1" value="c"> كتابة الأكواد البرمجية فقط</label>
+  </fieldset>
+  <fieldset><legend>2. ما أفضل وصف للقالب الجاهز؟</legend>
+   <label class="option"><input type="radio" name="q2" value="a" required> تصميم لا يمكن تعديله</label>
+   <label class="option"><input type="radio" name="q2" value="b"> نقطة بداية يمكن تخصيصها وتعديلها</label>
+   <label class="option"><input type="radio" name="q2" value="c"> ملف لا يعمل إلا دون إنترنت</label>
+  </fieldset>
+  <fieldset><legend>3. أين تنفّذ تعديلاتك على النصوص والصور؟</legend>
+   <label class="option"><input type="radio" name="q3" value="a" required> داخل مساحة التصميم وأدواتها</label>
+   <label class="option"><input type="radio" name="q3" value="b"> في إعدادات الطابعة</label>
+   <label class="option"><input type="radio" name="q3" value="c"> في سلة المحذوفات</label>
+  </fieldset>
+  <fieldset><legend>4. ماذا تفعل عادةً عند تحديد عنصر داخل التصميم؟</legend>
+   <label class="option"><input type="radio" name="q4" value="a" required> يُحذف الحساب تلقائيًا</label>
+   <label class="option"><input type="radio" name="q4" value="b"> تظهر خيارات لتعديل خصائص العنصر</label>
+   <label class="option"><input type="radio" name="q4" value="c"> يُغلق التصميم دائمًا</label>
+  </fieldset>
+  <fieldset><legend>5. ما الذي يجعل بطاقة الترحيب أكثر وضوحًا؟</legend>
+   <label class="option"><input type="radio" name="q5" value="a" required> إضافة أكبر عدد ممكن من العناصر</label>
+   <label class="option"><input type="radio" name="q5" value="b"> استخدام ألوان كثيرة دون تنسيق</label>
+   <label class="option"><input type="radio" name="q5" value="c" required> عنوان واضح وألوان متناسقة ومساحة مريحة</label>
+  </fieldset>
+  <button class="btn gold" type="submit">صحّح إجاباتي</button>
+ </form>
+ <div id="quizResult" class="feedback" aria-live="polite"></div>
+</section>
+
+<section class="panel">
+ <h2>معيار إكمال المستوى</h2>
+ <ul><li>إكمال الدروس الأربعة ووضع علامة الإنجاز لكل درس.</li><li>إنشاء بطاقة الترحيب وحفظها في حساب Canva.</li><li>الحصول على 4 إجابات صحيحة على الأقل من 5 في الاختبار.</li></ul>
+ <p>المستوى التالي: <strong>أساسيات التصميم</strong> — ستتعلم مبادئ الألوان والخطوط والمحاذاة والتوازن والتسلسل البصري، ثم تطبقها على تصميمك.</p>
+ <div class="actions"><a class="btn" href="../../">العودة إلى بوابة عالم التصميم</a><button class="btn gold" id="resetBtn" type="button">إعادة ضبط التقدم</button></div>
+ <p class="muted">يُحفظ تقدم الدروس في هذا المتصفح فقط. إذا استخدمت جهازًا أو متصفحًا آخر فلن ينتقل التقدم تلقائيًا إليه.</p>
+</section>
 </main>
 <footer class="footer wrap">عالم التصميم الذكي · تعلّم • جرّب • صمّم • أبدع</footer>
 <script>
-const KEY='designWorldCanvaL1';let state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){state={}}
+const KEY='designWorldCanvaL1';
+let state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(error){state={}}
 const boxes=[...document.querySelectorAll('.done')];
-function render(){let n=0;boxes.forEach(b=>{b.checked=!!state[b.dataset.id];if(b.checked)n++});document.getElementById('progressFill').style.width=(n/4*100)+'%';document.getElementById('progressText').textContent='أكملت '+n+' من 4 دروس';}
-boxes.forEach(b=>b.addEventListener('change',()=>{state[b.dataset.id]=b.checked;localStorage.setItem(KEY,JSON.stringify(state));render()}));render();
-document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'b',q2:'a',q3:'b'};let score=0;for(const [q,a] of Object.entries(answers)){if(new FormData(e.target).get(q)===a)score++}document.getElementById('quizResult').textContent='نتيجتك: '+score+' من 3. '+(score===3?'ممتاز! أتقنت أساسيات هذا المستوى.':score===2?'جيد جدًا، راجع النقطة التي أخطأت فيها.':'راجع الدروس ثم حاول مرة أخرى.');});
-document.getElementById('resetBtn').addEventListener('click',()=>{if(confirm('هل تريد مسح تقدم هذا المستوى من هذا المتصفح؟')){state={};localStorage.removeItem(KEY);render();document.getElementById('quizResult').textContent='';}});
+function renderProgress(){
+ let count=0;
+ boxes.forEach(box=>{box.checked=!!state[box.dataset.id];if(box.checked)count++});
+ const percent=Math.round(count/boxes.length*100);
+ document.getElementById('progressFill').style.width=percent+'%';
+ document.getElementById('progressText').textContent='أكملت '+count+' من '+boxes.length+' دروس · '+percent+'%';
+ const bar=document.getElementById('progressBar');
+ bar.setAttribute('aria-valuenow',String(count));
+}
+boxes.forEach(box=>box.addEventListener('change',()=>{
+ state[box.dataset.id]=box.checked;
+ try{localStorage.setItem(KEY,JSON.stringify(state))}catch(error){}
+ renderProgress();
+}));
+renderProgress();
+document.getElementById('quizForm').addEventListener('submit',event=>{
+ event.preventDefault();
+ const answers={q1:'a',q2:'b',q3:'a',q4:'b',q5:'c'};
+ const formData=new FormData(event.currentTarget);
+ let score=0;
+ Object.entries(answers).forEach(([question,answer])=>{if(formData.get(question)===answer)score++});
+ const result=document.getElementById('quizResult');
+ result.className='feedback '+(score>=4?'good':'retry');
+ let message=score===5?'ممتاز! أجبت عن جميع الأسئلة بشكل صحيح.':score===4?'أحسنت! حققت الحد المطلوب لإتقان أساسيات المستوى.':'راجع الدروس والتطبيقات ثم أعد المحاولة.';
+ result.textContent='نتيجتك: '+score+' من 5. '+message;
+});
+document.getElementById('resetBtn').addEventListener('click',()=>{
+ if(confirm('هل تريد مسح تقدم الدروس من هذا المتصفح؟')){
+  state={};
+  try{localStorage.removeItem(KEY)}catch(error){}
+  renderProgress();
+  document.getElementById('quizResult').textContent='';
+  document.getElementById('quizResult').className='feedback';
+ }
+});
 </script>
-</body></html>
+</body>
+</html>
