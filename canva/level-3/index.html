@@ -67,5 +67,6 @@ boxes.forEach(box=>box.addEventListener('change',()=>{state[box.dataset.id]=box.
 document.getElementById('quizForm').addEventListener('submit',event=>{event.preventDefault();const answers={q1:'b',q2:'c',q3:'a',q4:'b',q5:'c',q6:'b'};const data=new FormData(event.currentTarget);let score=0;Object.entries(answers).forEach(([q,a])=>{if(data.get(q)===a)score++});const result=document.getElementById('quizResult');result.className='feedback '+(score>=5?'good':'retry');result.textContent='نتيجتك: '+score+' من 6. '+(score===6?'ممتاز! أتقنت أساسيات تصميم السوشيال ميديا.':score===5?'أحسنت! اجتزت الاختبار بنجاح.':'راجع الدروس والتطبيقات ثم أعد المحاولة.')});
 document.getElementById('resetBtn').addEventListener('click',()=>{if(confirm('هل تريد مسح تقدم هذا المستوى من هذا المتصفح؟')){state={};try{localStorage.removeItem(KEY)}catch(error){}renderProgress();document.getElementById('quizResult').textContent='';document.getElementById('quizResult').className='feedback'}});
 </script>
+<script src="https://motaalemsmart.github.io/smart-learner-tools/shared/header.js?v=fc975536" defer></script>
 </body>
 </html>
